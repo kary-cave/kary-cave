@@ -1,4 +1,4 @@
-# Hi, I'm Phyu Sin Min Nyo 👋
+# Hi, I'm Phyu Sin Min Nyo 
 
 ### Aspiring Autonomous Robotics & AI Engineer
 
