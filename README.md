@@ -9,8 +9,7 @@ My long-term goal is to become an engineer who develops autonomous systems and i
 ### Current Focus
 
 - Python
-- C++
-- Object-Oriented Programming
+- C++ 
 - Mathematics for Robotics
 - Robotics Software Architecture
 
