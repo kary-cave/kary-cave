@@ -19,8 +19,6 @@ My interests lie in autonomous systems, robotics, and artificial intelligence, w
 
 - Autonomous Robotics
 - Artificial Intelligence
-- Robotics Software Architecture
-- Autonomous Navigation
 - Intelligent Control Systems
 - Human–Robot Interaction
 
