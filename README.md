@@ -1,4 +1,4 @@
-# Haii, I'm Phyu Sin Min Nyo 
+# I'm Phyu Sin Min Nyo 
 
 ### Aspiring Autonomous Robotics & AI Engineer
 
