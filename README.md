@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Phyu Sin Min Nyo 👋
 
-<!--
-**kary-cave/kary-cave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Autonomous Robotics & AI Engineer
 
-Here are some ideas to get you started:
+I'm an Information Technology student with a growing interest in robotics, artificial intelligence, and intelligent machines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My long-term goal is to become an engineer who develops autonomous systems and intelligent machines.
+
+### Current Focus
+
+- Python
+- C++
+- Object-Oriented Programming
+- Mathematics for Robotics
+- Robotics Software Architecture
+
+### Technologies
+
+- Python
+- C++
+- JavaScript
+- TypeScript
+- Git & GitHub
+
+### Currently Exploring
+
+- Autonomous Robotics
+- Artificial Intelligence
+- Intelligent Systems
+
+---
+
+*Building my foundation, one step at a time.*
