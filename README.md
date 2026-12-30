@@ -18,7 +18,6 @@ My long-term goal is to become an engineer who develops autonomous systems and i
 - Python
 - C++
 - JavaScript
-- TypeScript
 - Git & GitHub
 
 ### Currently Exploring
