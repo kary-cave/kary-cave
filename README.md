@@ -24,10 +24,11 @@ My interests lie in autonomous systems, robotics, and artificial intelligence, w
 
 ## Current Technical Focus
 
-- Python and Object-Oriented Programming
+- Python
 - C++ Programming
 - Mathematics for Robotics
 - Robot System Design and Architecture
+- Three.js for fun
 
 ## Contact
 
