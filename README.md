@@ -1,31 +1,36 @@
-Phyu Sin Min Nyo 
+# Phyu Sin Min Nyo
 
-### Aspiring Autonomous Robotics & AI Engineer
+### Autonomous Robotics & AI Engineering
 
-I'm an Information Technology student with a growing interest in robotics, artificial intelligence, and intelligent machines.
+Fourth-year Information Technology student at Thanlyin Technological University (TTU), Myanmar.
 
-My long-term goal is to become an engineer who develops autonomous systems and intelligent machines.
+## About Me
 
-### Current Focus
+My interests lie in autonomous systems, robotics, and artificial intelligence, with a focus on the software and computational foundations of intelligent machines. I am particularly interested in robotic systems architecture, autonomous navigation, and intelligent decision-making.
 
-- Python
-- C++ 
-- Mathematics for Robotics
-- Robotics Software Architecture
+## Technical Skills
 
-### Technologies
-
+**Programming Languages**
 - Python
 - C++
 - JavaScript
-- Git & GitHub
 
-### Currently Exploring
+## Areas of Interest
 
 - Autonomous Robotics
 - Artificial Intelligence
-- Intelligent Systems
+- Robotics Software Architecture
+- Autonomous Navigation
+- Intelligent Control Systems
+- Human–Robot Interaction
 
----
+## Current Technical Focus
 
-*Building my foundation, one step at a time.*
+- Python and Object-Oriented Programming
+- C++ Programming
+- Mathematics for Robotics
+- Robot System Design and Architecture
+
+## Contact
+
+- **GitHub:** [kary-cave](https://github.com/kary-cave)
